@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12",
+    "text": "New preprint: “2D-S$^{2}$CG: Structure- and Symmetry-Constrained Two-Dimensional Crystal Generation for Quantum Materials Design”.",
+    "link": "https://arxiv.org/abs/2612.26931"
+  },
+  {
     "date": "2026-09",
     "text": "New preprint: symmetry- and property-aware crystal generation with reinforcement learning (SPARC) for inverse materials design. Congratulations, Ting-Wei!",
     "link": "https://arxiv.org/abs/2609.13468"
@@ -21,6 +26,11 @@
     "date": "2026-06",
     "text": "Our perspective on the predictive design of quantum defects for next-generation quantum technologies is published in <i>Communications Materials</i>. Congratulations, Zhenyao!",
     "link": "https://doi.org/10.1038/s43246-026-01225-7"
+  },
+  {
+    "date": "2026-05",
+    "text": "Our collaborative work with Shenqiang Ren's group on “Chiral Molecular Intercalation Enables Light-Controlled 2D Multiferroic Heterostructures” is published in <i>Nano Letters</i>.",
+    "link": "https://doi.org/10.1021/acs.nanolett.6c00485"
   },
   {
     "date": "2026-03",
@@ -62,10 +72,6 @@
     "link": "https://doi.org/10.1038/s41524-025-01668-5"
   },
   {
-    "date": "2025",
-    "text": "Weiyi Gong successfully defends the PhD thesis. Congratulations, Dr. Gong!"
-  },
-  {
     "date": "2025-02",
     "text": "The work on persistent homology features for defect formation energy prediction is published in <i>Chemistry of Materials</i>. Congratulations, Zhenyao!",
     "link": "https://doi.org/10.1021/acs.chemmater.4c03028"
@@ -74,6 +80,10 @@
     "date": "2025-02",
     "text": "Our collaborative work with Shenqiang Ren's group on chiral molecular magnet superstructures with light control is published in <i>Nano Letters</i>.",
     "link": "https://doi.org/10.1021/acs.nanolett.4c06107"
+  },
+  {
+    "date": "2025",
+    "text": "Weiyi Gong successfully defends the PhD thesis. Congratulations, Dr. Gong!"
   },
   {
     "date": "2024-07",
